@@ -4,7 +4,7 @@
 
 [![四套 UI 的真实浏览器画面。Coss UI 文档登记表、Align UI 稿件队列、daisyUI 执行记录、HeroUI 项目侧栏。](media/cover.png)](#四套-ui-实录)
 
-[观看 36.5 秒总览（MP4）](media/overview.mp4) · [查看四方案同屏对照](media/comparison-desktop.webp) · [查看手机宽度下的 HeroUI](media/heroui-mobile.webp)
+[在线播放 36.5 秒总览](https://1byteone.github.io/ai-passage-creator-ui-comparison/#overview) · [获取 MP4](media/overview.mp4) · [查看四方案同屏对照](media/comparison-desktop.webp) · [查看窄屏 HeroUI](media/heroui-mobile.webp)
 
 ## 四套 UI 实录
 
@@ -16,7 +16,14 @@
 
 [![搜索命中一篇文章后，详情弹窗显示文档信息和编辑入口。](media/coss.png)](media/coss.png)
 
-[观看完整操作（MP4）](media/coss.mp4) · [搜索动图](media/coss-preview.webp)
+[在线播放 Coss UI 演示](https://1byteone.github.io/ai-passage-creator-ui-comparison/#coss) · [获取 MP4](media/coss.mp4)
+
+<details>
+<summary>查看搜索动图</summary>
+
+![在 Coss UI 文档登记表中输入关键词，结果收窄为一篇。](media/coss-preview.webp)
+
+</details>
 
 ### Align UI · 稿件队列
 
@@ -24,7 +31,14 @@
 
 [![稿件队列选中一篇草稿，右侧显示正文节选与编辑入口。](media/align.png)](media/align.png)
 
-[观看完整操作（MP4）](media/align.mp4) · [预览切换动图](media/align-preview.webp)
+[在线播放 Align UI 演示](https://1byteone.github.io/ai-passage-creator-ui-comparison/#align) · [获取 MP4](media/align.mp4)
+
+<details>
+<summary>查看预览切换动图</summary>
+
+![在 Align UI 稿件队列中切换选中稿件，右侧预览随之更新。](media/align-preview.webp)
+
+</details>
 
 ### daisyUI · 执行记录
 
@@ -32,7 +46,14 @@
 
 [![失败记录展开后显示缺少访谈样本的原因，以及打开关联文档的入口。](media/daisy.png)](media/daisy.png)
 
-[观看完整操作（MP4）](media/daisy.mp4) · [展开记录动图](media/daisy-preview.webp)
+[在线播放 daisyUI 演示](https://1byteone.github.io/ai-passage-creator-ui-comparison/#daisy) · [获取 MP4](media/daisy.mp4)
+
+<details>
+<summary>查看展开记录动图</summary>
+
+![切换到 daisyUI 执行记录并展开一条失败任务。](media/daisy-preview.webp)
+
+</details>
 
 ### HeroUI · 项目续写
 
@@ -40,7 +61,14 @@
 
 [![品牌内容中心打开项目侧栏，全部文档页签显示稿件列表。](media/heroui.png)](media/heroui.png)
 
-[观看完整操作（MP4）](media/heroui.mp4) · [项目侧栏动图](media/heroui-preview.webp)
+[在线播放 HeroUI 演示](https://1byteone.github.io/ai-passage-creator-ui-comparison/#heroui) · [获取 MP4](media/heroui.mp4)
+
+<details>
+<summary>查看项目侧栏动图</summary>
+
+![打开 HeroUI 项目侧栏并切换到全部文档。](media/heroui-preview.webp)
+
+</details>
 
 ## 交互状态与窄屏
 
