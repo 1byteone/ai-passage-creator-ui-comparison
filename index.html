@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>灵犀智能写作 · 四套 UI 演示</title>
+  <meta name="description" content="用真实浏览器操作对照 Coss UI、Align UI、daisyUI 与 HeroUI 的写作工作流。">
+  <meta property="og:title" content="灵犀智能写作 · 四套 UI 演示">
+  <meta property="og:description" content="文档检索、稿件审阅、失败恢复和项目续写的真实操作录屏。">
+  <meta property="og:image" content="https://1byteone.github.io/ai-passage-creator-ui-comparison/media/cover.png">
+  <meta property="og:image:alt" content="灵犀智能写作的四套真实 UI 截图">
+  <meta property="og:url" content="https://1byteone.github.io/ai-passage-creator-ui-comparison/">
+  <meta property="og:type" content="website">
+  <style>
+    :root{color-scheme:light dark;font-family:system-ui,"Microsoft YaHei",sans-serif;line-height:1.6}
+    body{margin:0}
+    main{max-width:64rem;margin:auto;padding:clamp(1.25rem,4vw,3rem)}
+    header{margin-bottom:1.5rem}
+    h1{font-size:clamp(1.7rem,4vw,3rem);line-height:1.2;margin:.75rem 0}
+    h2{font-size:1.17rem;margin:0 0 .65rem}
+    p{margin:.5rem 0}
+    section{margin-bottom:1.5rem;scroll-margin-top:1rem}
+    video{display:block;width:100%;background:#101b2d;border-radius:.55rem}
+    .demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:1.2rem}
+    a:focus-visible,video:focus-visible{outline:3px solid Highlight;outline-offset:4px}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="https://github.com/1byteone/ai-passage-creator-ui-comparison#readme">返回 GitHub README</a>
+      <h1>灵犀智能写作</h1>
+      <p>四种组件方案在同一套写作工作流中的浏览器实录，附简体中文字幕。</p>
+    </header>
+    <section id="overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">四套 UI 总览 · 36.5 秒</h2>
+      <video controls playsinline preload="metadata" width="1440" height="1002" poster="media/overview-poster.png" aria-labelledby="overview-title">
+        <source src="media/overview.mp4" type="video/mp4">
+      </video>
+      <p><a href="media/overview.mp4" download>下载总览 MP4</a></p>
+    </section>
+    <div class="demos">
+      <section id="coss" aria-labelledby="coss-title">
+        <h2 id="coss-title">Coss UI · 文档登记表</h2>
+        <video controls playsinline preload="none" poster="media/coss.png" aria-labelledby="coss-title">
+          <source src="media/coss.mp4" type="video/mp4">
+        </video>
+      </section>
+      <section id="align" aria-labelledby="align-title">
+        <h2 id="align-title">Align UI · 稿件队列</h2>
+        <video controls playsinline preload="none" poster="media/align.png" aria-labelledby="align-title">
+          <source src="media/align.mp4" type="video/mp4">
+        </video>
+      </section>
+      <section id="daisy" aria-labelledby="daisy-title">
+        <h2 id="daisy-title">daisyUI · 执行记录</h2>
+        <video controls playsinline preload="none" poster="media/daisy.png" aria-labelledby="daisy-title">
+          <source src="media/daisy.mp4" type="video/mp4">
+        </video>
+      </section>
+      <section id="heroui" aria-labelledby="heroui-title">
+        <h2 id="heroui-title">HeroUI · 项目续写</h2>
+        <video controls playsinline preload="none" poster="media/heroui.png" aria-labelledby="heroui-title">
+          <source src="media/heroui.mp4" type="video/mp4">
+        </video>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
