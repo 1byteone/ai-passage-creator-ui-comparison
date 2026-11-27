@@ -13,7 +13,7 @@
 
 ## 在本地原型复拍
 
-以下命令在原型源码目录运行。使用已有依赖锁文件安装 Node.js 依赖，并安装 Playwright 的 Chromium。
+以下命令在仓库根目录运行。使用依赖锁文件安装 Node.js 依赖，并安装 Playwright 的 Chromium。
 
 ```sh
 npm ci

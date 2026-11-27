@@ -1,0 +1,68 @@
+.brand-logo-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px;
+  min-width: 0;
+  color: inherit;
+  text-align: start;
+  border-radius: 6px;
+  background: transparent;
+}
+
+.brand-logo-trigger:hover { background: var(--surface-muted); }
+.brand-logo-trigger:focus-visible, .brand-logo-option:focus-visible { outline: 2px solid var(--accent-strong); outline-offset: 2px; }
+.brand-logo-trigger img { display: block; flex: 0 0 34px; object-fit: contain; }
+.brand-logo-trigger .brand-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand-logo-trigger .brand-caption { display: block; }
+
+.brand-logo-picker {
+  display: grid;
+  gap: 12px;
+  color: var(--foreground);
+}
+
+.brand-logo-picker h3 { font-size: 13px; font-weight: 650; margin: 0 0 4px; }
+.brand-logo-feedback { margin: 0; font-size: 13px; color: var(--foreground-muted); }
+.brand-logo-feedback[role="alert"] { color: var(--foreground); }
+.brand-logo-options { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
+
+.brand-logo-option {
+  position: relative;
+  display: flex;
+  min-height: 67px;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 3px 1px 5px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--foreground);
+  font-size: 11px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.brand-logo-option:hover { background: var(--surface-muted); }
+.brand-logo-option[aria-pressed="true"] { border-color: var(--accent-strong); background: var(--accent-soft); }
+.brand-logo-option img { object-fit: contain; width: 44px; height: 44px; }
+.brand-logo-check { position: absolute; top: 4px; right: 4px; color: var(--accent-strong); }
+
+[data-brand-family="primary"] .brand-logo-options { grid-template-columns: minmax(0, 1fr); }
+[data-brand-family="primary"] .brand-logo-option {
+  justify-self: start;
+  flex-direction: row;
+  justify-content: start;
+  min-height: 44px;
+  gap: 6px;
+  padding: 2px 24px 2px 4px;
+}
+[data-brand-family="primary"] .brand-logo-option img { width: 32px; height: 32px; }
+
+@media (max-width: 760px) {
+  .brand-logo-picker { gap: 8px; }
+  .brand-logo-option { min-height: 63px; }
+}

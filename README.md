@@ -6,6 +6,19 @@
 
 [在线播放 36.5 秒总览](https://1byteone.github.io/ai-passage-creator-ui-comparison/#overview) · [获取 MP4](media/overview.mp4) · [查看四方案同屏对照](media/comparison-desktop.webp) · [查看窄屏 HeroUI](media/heroui-mobile.webp)
 
+## 本地运行
+
+需要 Node.js 20.19+ 或 22.12+。
+
+```sh
+git clone https://github.com/1byteone/ai-passage-creator-ui-comparison.git
+cd ai-passage-creator-ui-comparison
+npm ci
+npm run dev
+```
+
+打开终端显示的 Vite 地址。默认端口为 5180。可从侧栏进入「方案对照与说明」，或在地址后加 `?kit=daisy&view=compare`。
+
 ## 四套 UI 实录
 
 每段视频使用初始示例数据录制，带简体中文字幕。点击截图可查看原尺寸。
@@ -95,4 +108,14 @@ flowchart LR
     App --> Mock["Mock AI"]
 ```
 
-当前公开仓库用于展示浏览器截图和录屏。可在 [拍摄记录](capture-notes.md) 查阅视口、示例数据和复拍说明。
+## 构建与验证
+
+```sh
+npm run build
+npx playwright install chromium firefox webkit
+npm run test:e2e
+npm run test:e2e:cross-browser
+npm run test:a11y
+```
+
+应用和服务实现位于 [src](src/)，品牌资源位于 [public](public/)，浏览器测试位于 [tests](tests/)。[组件来源与许可](docs/ui-library-research.md) 和 [拍摄记录](capture-notes.md) 说明组件接入与素材复拍方式。

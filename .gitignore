@@ -1,0 +1,14 @@
+/node_modules/
+/dist/
+/artifacts/
+/playwright-report/
+/test-results/
+/playwright/.cache/
+/.tmp-*/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

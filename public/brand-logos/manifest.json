@@ -1,0 +1,1718 @@
+{
+  "sources": {
+    "graphic": "codex-clipboard-6034b306-f5c9-4a5c-9f8e-903a1aeb1689.png",
+    "lingxi": "codex-clipboard-8a9fdde3-83d2-4d59-af02-d9464f909771.png",
+    "primary": "codex-clipboard-95b4439b-9317-46d7-9f0c-1a233c5f615f.png"
+  },
+  "source_size": [
+    1312,
+    1199
+  ],
+  "processed_at": "2026-11-26T22:01:04+08:00",
+  "segmentation": "measured grid, local background surface and foreground mask",
+  "format": "RGBA PNG",
+  "content_max_px": 104,
+  "minimum_padding_px": 12,
+  "assets": [
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 1,
+      "file": "coss-lingxi-01.png",
+      "candidate_bbox": [
+        254,
+        220,
+        360,
+        310
+      ],
+      "trim_bbox": [
+        273,
+        229,
+        342,
+        301
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4444,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 2,
+      "file": "coss-lingxi-02.png",
+      "candidate_bbox": [
+        394,
+        220,
+        500,
+        310
+      ],
+      "trim_bbox": [
+        412,
+        229,
+        484,
+        302
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4247,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 3,
+      "file": "coss-lingxi-03.png",
+      "candidate_bbox": [
+        526,
+        220,
+        632,
+        310
+      ],
+      "trim_bbox": [
+        543,
+        229,
+        617,
+        301
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4054,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 4,
+      "file": "coss-lingxi-04.png",
+      "candidate_bbox": [
+        656,
+        220,
+        762,
+        310
+      ],
+      "trim_bbox": [
+        674,
+        230,
+        746,
+        302
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4444,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 5,
+      "file": "coss-lingxi-05.png",
+      "candidate_bbox": [
+        788,
+        220,
+        894,
+        310
+      ],
+      "trim_bbox": [
+        802,
+        229,
+        875,
+        299
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4247,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 6,
+      "file": "coss-lingxi-06.png",
+      "candidate_bbox": [
+        917,
+        220,
+        1023,
+        310
+      ],
+      "trim_bbox": [
+        934,
+        229,
+        1005,
+        301
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4444,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 7,
+      "file": "coss-lingxi-07.png",
+      "candidate_bbox": [
+        1047,
+        220,
+        1153,
+        310
+      ],
+      "trim_bbox": [
+        1063,
+        227,
+        1138,
+        297
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3867,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "lingxi",
+      "index": 8,
+      "file": "coss-lingxi-08.png",
+      "candidate_bbox": [
+        1177,
+        220,
+        1283,
+        310
+      ],
+      "trim_bbox": [
+        1191,
+        229,
+        1266,
+        300
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3867,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 1,
+      "file": "coss-graphic-01.png",
+      "candidate_bbox": [
+        56,
+        195,
+        176,
+        311
+      ],
+      "trim_bbox": [
+        72,
+        206,
+        161,
+        306
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.04,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 2,
+      "file": "coss-graphic-02.png",
+      "candidate_bbox": [
+        209,
+        195,
+        329,
+        311
+      ],
+      "trim_bbox": [
+        224,
+        204,
+        316,
+        307
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0097,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 3,
+      "file": "coss-graphic-03.png",
+      "candidate_bbox": [
+        360,
+        195,
+        480,
+        311
+      ],
+      "trim_bbox": [
+        373,
+        206,
+        467,
+        306
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.04,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 4,
+      "file": "coss-graphic-04.png",
+      "candidate_bbox": [
+        508,
+        195,
+        628,
+        311
+      ],
+      "trim_bbox": [
+        524,
+        207,
+        614,
+        306
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0505,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 5,
+      "file": "coss-graphic-05.png",
+      "candidate_bbox": [
+        56,
+        349,
+        176,
+        464
+      ],
+      "trim_bbox": [
+        74,
+        359,
+        153,
+        455
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0833,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 6,
+      "file": "coss-graphic-06.png",
+      "candidate_bbox": [
+        209,
+        349,
+        329,
+        464
+      ],
+      "trim_bbox": [
+        224,
+        359,
+        315,
+        452
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1183,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 7,
+      "file": "coss-graphic-07.png",
+      "candidate_bbox": [
+        360,
+        349,
+        480,
+        464
+      ],
+      "trim_bbox": [
+        373,
+        356,
+        468,
+        457
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0297,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "graphic",
+      "index": 8,
+      "file": "coss-graphic-08.png",
+      "candidate_bbox": [
+        508,
+        349,
+        628,
+        464
+      ],
+      "trim_bbox": [
+        526,
+        359,
+        611,
+        454
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0947,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "coss",
+      "family": "primary",
+      "index": 1,
+      "file": "coss-primary-01.png",
+      "candidate_bbox": [
+        60,
+        192,
+        163,
+        295
+      ],
+      "trim_bbox": [
+        69,
+        200,
+        151,
+        293
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1183,
+      "label_source": "overview row heading",
+      "near_candidate_edge": true
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 1,
+      "file": "align-lingxi-01.png",
+      "candidate_bbox": [
+        255,
+        445,
+        361,
+        535
+      ],
+      "trim_bbox": [
+        272,
+        454,
+        349,
+        524
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3506,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 2,
+      "file": "align-lingxi-02.png",
+      "candidate_bbox": [
+        394,
+        445,
+        500,
+        535
+      ],
+      "trim_bbox": [
+        408,
+        454,
+        485,
+        524
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3506,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 3,
+      "file": "align-lingxi-03.png",
+      "candidate_bbox": [
+        526,
+        445,
+        632,
+        535
+      ],
+      "trim_bbox": [
+        544,
+        454,
+        617,
+        523
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4247,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 4,
+      "file": "align-lingxi-04.png",
+      "candidate_bbox": [
+        658,
+        445,
+        764,
+        535
+      ],
+      "trim_bbox": [
+        673,
+        453,
+        749,
+        526
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3684,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 5,
+      "file": "align-lingxi-05.png",
+      "candidate_bbox": [
+        788,
+        445,
+        894,
+        535
+      ],
+      "trim_bbox": [
+        802,
+        454,
+        880,
+        524
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3333,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 6,
+      "file": "align-lingxi-06.png",
+      "candidate_bbox": [
+        918,
+        445,
+        1024,
+        535
+      ],
+      "trim_bbox": [
+        933,
+        451,
+        1009,
+        527
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3684,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 7,
+      "file": "align-lingxi-07.png",
+      "candidate_bbox": [
+        1047,
+        445,
+        1153,
+        535
+      ],
+      "trim_bbox": [
+        1063,
+        452,
+        1138,
+        526
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3867,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "lingxi",
+      "index": 8,
+      "file": "align-lingxi-08.png",
+      "candidate_bbox": [
+        1179,
+        445,
+        1285,
+        535
+      ],
+      "trim_bbox": [
+        1192,
+        451,
+        1269,
+        526
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3506,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 1,
+      "file": "align-graphic-01.png",
+      "candidate_bbox": [
+        694,
+        195,
+        814,
+        311
+      ],
+      "trim_bbox": [
+        703,
+        206,
+        807,
+        297
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 2,
+      "file": "align-graphic-02.png",
+      "candidate_bbox": [
+        847,
+        195,
+        967,
+        311
+      ],
+      "trim_bbox": [
+        857,
+        209,
+        956,
+        295
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0505,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 3,
+      "file": "align-graphic-03.png",
+      "candidate_bbox": [
+        998,
+        195,
+        1118,
+        311
+      ],
+      "trim_bbox": [
+        1016,
+        214,
+        1101,
+        294
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.2235,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 4,
+      "file": "align-graphic-04.png",
+      "candidate_bbox": [
+        1145,
+        195,
+        1265,
+        311
+      ],
+      "trim_bbox": [
+        1156,
+        204,
+        1254,
+        303
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0505,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 5,
+      "file": "align-graphic-05.png",
+      "candidate_bbox": [
+        694,
+        349,
+        814,
+        464
+      ],
+      "trim_bbox": [
+        702,
+        366,
+        808,
+        442
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 0.9811,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 6,
+      "file": "align-graphic-06.png",
+      "candidate_bbox": [
+        847,
+        349,
+        967,
+        464
+      ],
+      "trim_bbox": [
+        855,
+        366,
+        960,
+        444
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 0.9905,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 7,
+      "file": "align-graphic-07.png",
+      "candidate_bbox": [
+        998,
+        349,
+        1118,
+        464
+      ],
+      "trim_bbox": [
+        1015,
+        360,
+        1103,
+        450
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1556,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "graphic",
+      "index": 8,
+      "file": "align-graphic-08.png",
+      "candidate_bbox": [
+        1145,
+        349,
+        1265,
+        464
+      ],
+      "trim_bbox": [
+        1157,
+        354,
+        1255,
+        456
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0196,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "align",
+      "family": "primary",
+      "index": 1,
+      "file": "align-primary-01.png",
+      "candidate_bbox": [
+        57,
+        434,
+        166,
+        539
+      ],
+      "trim_bbox": [
+        62,
+        445,
+        158,
+        537
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0833,
+      "label_source": "overview row heading",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 1,
+      "file": "daisy-lingxi-01.png",
+      "candidate_bbox": [
+        258,
+        668,
+        364,
+        764
+      ],
+      "trim_bbox": [
+        274,
+        677,
+        351,
+        753
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3506,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 2,
+      "file": "daisy-lingxi-02.png",
+      "candidate_bbox": [
+        396,
+        668,
+        502,
+        764
+      ],
+      "trim_bbox": [
+        408,
+        676,
+        490,
+        755
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.2683,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 3,
+      "file": "daisy-lingxi-03.png",
+      "candidate_bbox": [
+        528,
+        668,
+        634,
+        764
+      ],
+      "trim_bbox": [
+        543,
+        674,
+        622,
+        754
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 4,
+      "file": "daisy-lingxi-04.png",
+      "candidate_bbox": [
+        658,
+        668,
+        764,
+        764
+      ],
+      "trim_bbox": [
+        672,
+        675,
+        754,
+        753
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.2683,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 5,
+      "file": "daisy-lingxi-05.png",
+      "candidate_bbox": [
+        791,
+        668,
+        897,
+        764
+      ],
+      "trim_bbox": [
+        804,
+        677,
+        883,
+        753
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3165,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 6,
+      "file": "daisy-lingxi-06.png",
+      "candidate_bbox": [
+        921,
+        668,
+        1027,
+        764
+      ],
+      "trim_bbox": [
+        935,
+        680,
+        1013,
+        752
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3333,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 7,
+      "file": "daisy-lingxi-07.png",
+      "candidate_bbox": [
+        1051,
+        668,
+        1157,
+        764
+      ],
+      "trim_bbox": [
+        1072,
+        677,
+        1140,
+        754
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3506,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "lingxi",
+      "index": 8,
+      "file": "daisy-lingxi-08.png",
+      "candidate_bbox": [
+        1181,
+        668,
+        1287,
+        764
+      ],
+      "trim_bbox": [
+        1193,
+        676,
+        1272,
+        753
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3165,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 1,
+      "file": "daisy-graphic-01.png",
+      "candidate_bbox": [
+        57,
+        671,
+        177,
+        789
+      ],
+      "trim_bbox": [
+        70,
+        680,
+        169,
+        781
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0297,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 2,
+      "file": "daisy-graphic-02.png",
+      "candidate_bbox": [
+        210,
+        671,
+        330,
+        789
+      ],
+      "trim_bbox": [
+        221,
+        677,
+        322,
+        784
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 0.972,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 3,
+      "file": "daisy-graphic-03.png",
+      "candidate_bbox": [
+        360,
+        671,
+        480,
+        792
+      ],
+      "trim_bbox": [
+        368,
+        675,
+        478,
+        786
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 0.9369,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 4,
+      "file": "daisy-graphic-04.png",
+      "candidate_bbox": [
+        508,
+        671,
+        628,
+        789
+      ],
+      "trim_bbox": [
+        530,
+        684,
+        611,
+        776
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1304,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 5,
+      "file": "daisy-graphic-05.png",
+      "candidate_bbox": [
+        57,
+        818,
+        177,
+        934
+      ],
+      "trim_bbox": [
+        70,
+        830,
+        168,
+        920
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0612,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 6,
+      "file": "daisy-graphic-06.png",
+      "candidate_bbox": [
+        210,
+        818,
+        330,
+        934
+      ],
+      "trim_bbox": [
+        229,
+        832,
+        328,
+        925
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0505,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 7,
+      "file": "daisy-graphic-07.png",
+      "candidate_bbox": [
+        360,
+        818,
+        480,
+        934
+      ],
+      "trim_bbox": [
+        380,
+        832,
+        467,
+        922
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1556,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "graphic",
+      "index": 8,
+      "file": "daisy-graphic-08.png",
+      "candidate_bbox": [
+        508,
+        818,
+        628,
+        934
+      ],
+      "trim_bbox": [
+        526,
+        830,
+        617,
+        924
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1064,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "daisy",
+      "family": "primary",
+      "index": 1,
+      "file": "daisy-primary-01.png",
+      "candidate_bbox": [
+        56,
+        674,
+        166,
+        778
+      ],
+      "trim_bbox": [
+        62,
+        683,
+        160,
+        776
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0612,
+      "label_source": "overview row heading",
+      "near_candidate_edge": true
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 1,
+      "file": "heroui-lingxi-01.png",
+      "candidate_bbox": [
+        262,
+        890,
+        368,
+        982
+      ],
+      "trim_bbox": [
+        282,
+        908,
+        355,
+        973
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4247,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 2,
+      "file": "heroui-lingxi-02.png",
+      "candidate_bbox": [
+        398,
+        890,
+        504,
+        982
+      ],
+      "trim_bbox": [
+        417,
+        907,
+        492,
+        974
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3867,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 3,
+      "file": "heroui-lingxi-03.png",
+      "candidate_bbox": [
+        534,
+        890,
+        640,
+        982
+      ],
+      "trim_bbox": [
+        550,
+        909,
+        624,
+        973
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4054,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 4,
+      "file": "heroui-lingxi-04.png",
+      "candidate_bbox": [
+        665,
+        890,
+        771,
+        982
+      ],
+      "trim_bbox": [
+        682,
+        905,
+        751,
+        975
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4857,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 5,
+      "file": "heroui-lingxi-05.png",
+      "candidate_bbox": [
+        796,
+        890,
+        902,
+        982
+      ],
+      "trim_bbox": [
+        812,
+        907,
+        886,
+        972
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4054,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 6,
+      "file": "heroui-lingxi-06.png",
+      "candidate_bbox": [
+        928,
+        890,
+        1034,
+        982
+      ],
+      "trim_bbox": [
+        942,
+        905,
+        1012,
+        976
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4648,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 7,
+      "file": "heroui-lingxi-07.png",
+      "candidate_bbox": [
+        1056,
+        890,
+        1162,
+        982
+      ],
+      "trim_bbox": [
+        1068,
+        910,
+        1144,
+        971
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.3684,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "lingxi",
+      "index": 8,
+      "file": "heroui-lingxi-08.png",
+      "candidate_bbox": [
+        1184,
+        890,
+        1290,
+        982
+      ],
+      "trim_bbox": [
+        1198,
+        907,
+        1271,
+        976
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.4247,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 1,
+      "file": "heroui-graphic-01.png",
+      "candidate_bbox": [
+        697,
+        671,
+        817,
+        789
+      ],
+      "trim_bbox": [
+        712,
+        686,
+        806,
+        774
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1064,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 2,
+      "file": "heroui-graphic-02.png",
+      "candidate_bbox": [
+        851,
+        671,
+        971,
+        789
+      ],
+      "trim_bbox": [
+        868,
+        687,
+        957,
+        779
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1304,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 3,
+      "file": "heroui-graphic-03.png",
+      "candidate_bbox": [
+        1002,
+        671,
+        1122,
+        789
+      ],
+      "trim_bbox": [
+        1018,
+        683,
+        1107,
+        780
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0722,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 4,
+      "file": "heroui-graphic-04.png",
+      "candidate_bbox": [
+        1147,
+        671,
+        1267,
+        789
+      ],
+      "trim_bbox": [
+        1164,
+        688,
+        1249,
+        775
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1954,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 5,
+      "file": "heroui-graphic-05.png",
+      "candidate_bbox": [
+        697,
+        818,
+        817,
+        934
+      ],
+      "trim_bbox": [
+        708,
+        831,
+        812,
+        924
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 6,
+      "file": "heroui-graphic-06.png",
+      "candidate_bbox": [
+        851,
+        818,
+        971,
+        934
+      ],
+      "trim_bbox": [
+        873,
+        832,
+        956,
+        922
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1556,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 7,
+      "file": "heroui-graphic-07.png",
+      "candidate_bbox": [
+        1002,
+        818,
+        1122,
+        934
+      ],
+      "trim_bbox": [
+        1019,
+        828,
+        1107,
+        925
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.0722,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "graphic",
+      "index": 8,
+      "file": "heroui-graphic-08.png",
+      "candidate_bbox": [
+        1147,
+        818,
+        1267,
+        934
+      ],
+      "trim_bbox": [
+        1164,
+        832,
+        1251,
+        923
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.1429,
+      "label_source": "source grid reading order",
+      "near_candidate_edge": false
+    },
+    {
+      "kit": "heroui",
+      "family": "primary",
+      "index": 1,
+      "file": "heroui-primary-01.png",
+      "candidate_bbox": [
+        60,
+        917,
+        160,
+        1008
+      ],
+      "trim_bbox": [
+        69,
+        927,
+        154,
+        1006
+      ],
+      "canvas": [
+        128,
+        128
+      ],
+      "scale": 1.2235,
+      "label_source": "overview row heading",
+      "near_candidate_edge": true
+    }
+  ]
+}
